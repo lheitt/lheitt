@@ -72,7 +72,7 @@
 
 &nbsp;
 <h1>💼 Experiencia Profesional</h1>
-<h3 align="center">Full Stack Engineer en GUNDO (2022 - presente)</h3>
+<h3 align="center">Full Stack Engineer en GUNDO (05.2022 - 06.2026)</h3>
 <p align="center">
     Desarrollo de aplicaciones web y mobile de alto rendimiento utilizando React, React Native, TypeScript, NestJS y Firebase.
     Liderazgo de proyectos, integración de soluciones e-commerce y implementación de plataformas de personalización.
@@ -81,6 +81,25 @@
 &nbsp;
 <h1>📌 Proyectos Destacados</h1>
 
+<h2 align="center">Cookie - E-commerce para Mascotas</h2>
+<h4>Plataforma de e-commerce full stack orientada a la venta de productos para mascotas. Desarrollé tanto el frontend como el backend: catálogo de productos y categorías, carrito de compras con soporte para usuarios anónimos y registrados, sistema de cupones, checkout con integración de MercadoPago, gestión de pedidos y direcciones, perfiles de mascotas, sistema de puntos y reseñas, wishlist, newsletter, blog y autenticación con Google OAuth además del login tradicional con tokens de acceso y refresco.
+Tecnologías utilizadas: React, TypeScript, Vite, Tailwind CSS, Zustand, React Router, Framer Motion para el Frontend y NestJS, TypeScript, Firebase para el Backend.</h4>
+&nbsp;
+<p align="center">
+    <a><img width="350px" src="./images/Cookie/Home.png"></a>
+    <a><img width="350px" src="./images/Cookie/Productos.png"></a>
+</p>
+
+<p align="center">
+    <a><img width="350px" src="./images/Cookie/Perfil.png"></a>
+    <a><img width="350px" src="./images/Cookie/Checkout.png"></a>
+</p>
+
+<p align="center" width="400">
+    <a href="https://cookieperros.com.ar/">Visitar Web</a>
+</p>
+
+&nbsp;
 <h2 align="center">Integración E-commerce Ametller Origen</h2>
 <h4>Integré soluciones e-commerce para Ametller Origen, garantizando compatibilidad y rendimiento óptimo entre múltiples plataformas. Desarrollé APIs RESTful robustas, implementé sistemas de sincronización de datos en tiempo real y optimicé la arquitectura para manejar alto volumen de transacciones. El proyecto incluyó integración con sistemas de inventario, procesamiento de pagos y analytics avanzados.
 Tecnologías utilizadas: TypeScript, NestJS, React, Firebase.</h4>
